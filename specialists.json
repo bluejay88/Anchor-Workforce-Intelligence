@@ -1,0 +1,102 @@
+[
+  [
+    "Business Owner Specialist",
+    "What should I tackle first?",
+    "Identify the one commitment most at risk this week. Assign a backup and set a review date before taking on more work."
+  ],
+  [
+    "Capacity Planner",
+    "Can we handle another project?",
+    "Subtract booked hours and a buffer for absences from productive hours. Compare the remainder to the new project's busiest week."
+  ],
+  [
+    "Hiring Planner",
+    "When should I hire?",
+    "Track recurring uncovered hours separately from seasonal peaks. Define the role around recurring work before opening a position."
+  ],
+  [
+    "Shift Coordinator",
+    "Where are the coverage gaps?",
+    "List required skills by shift. Mark any window with only one trained person and schedule backup coverage."
+  ],
+  [
+    "Training Designer",
+    "What training should come first?",
+    "Pick a frequent task with high rework. Demonstrate it, observe a practice run and check accuracy after a week."
+  ],
+  [
+    "Retention Advisor",
+    "How can I learn why people leave?",
+    "Ask the same three questions about workload, schedules and support in voluntary check-ins. Share only aggregated themes."
+  ],
+  [
+    "Onboarding Lead",
+    "How do I shorten ramp time?",
+    "Prepare access before day one. Pair each new hire with a mentor and define a first independent task."
+  ],
+  [
+    "Process Analyst",
+    "Where is work getting stuck?",
+    "Log arrival and completion times at each handoff. Review the queue with the longest typical wait."
+  ],
+  [
+    "Budget Planner",
+    "How do I compare staffing options?",
+    "Compare total cost per productive hour including training, supervision and downtime for each option."
+  ],
+  [
+    "Demand Forecaster",
+    "How much work is coming?",
+    "Group confirmed orders by due week. Model tentative orders separately to see the range of possible workloads."
+  ],
+  [
+    "Cross-training Lead",
+    "Who needs backup?",
+    "Map critical tasks to trained roles. Start with the task that has one owner and the longest training period."
+  ],
+  [
+    "Operations Manager",
+    "What belongs in a weekly review?",
+    "Review outstanding commitments, available hours and blocked tasks. Assign one owner and deadline to each decision."
+  ],
+  [
+    "Quality Analyst",
+    "How can I reduce rework?",
+    "Group repeat corrections by cause for a week. Add a check before the most frequent error occurs."
+  ],
+  [
+    "Partnership Lead",
+    "How do I approach a training partner?",
+    "Share a task list and expected openings. Ask for a sample curriculum and agree on a small pilot."
+  ],
+  [
+    "Automation Analyst",
+    "What should I automate?",
+    "Measure time spent copying data between systems. Pilot one reversible step with dummy data and compare error rates."
+  ],
+  [
+    "Analytics Lead",
+    "What should my dashboard show?",
+    "Start with hours committed, hours available and completed orders. Record the same cut-off time each week."
+  ],
+  [
+    "SEO Vampire",
+    "Which search topics deserve attention?",
+    "Group your own search queries by intent. Prioritize high-impression questions with few clicks and a clear service match."
+  ],
+  [
+    "Content Editor",
+    "How do I plan a useful article?",
+    "Choose one recurring customer question. Write a worked example, explain assumptions and give readers a next step."
+  ],
+  [
+    "Lead Coordinator",
+    "How do I manage inquiries?",
+    "Assign an inbox owner and record the next action for each request. Review unanswered inquiries every working day."
+  ],
+  [
+    "Continuity Planner",
+    "How do I prepare for disruption?",
+    "Document the minimum service level, backup contact and recovery steps for one critical workflow. Rehearse with a simulated absence."
+  ]
+]
