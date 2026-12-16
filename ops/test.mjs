@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {run,decide,inspect,day} from './engine.mjs';
+const data=new Map();
+const store={get:async k=>data.get(k),set:async(k,v)=>data.set(k,v),setJSON:async(k,v)=>data.set(k,v),async *list(){yield {blobs:[{key:'events/'+day(1)+'/home/test'}]}}};
+const issue=await run(store,'test');
+assert.equal((await inspect(store,issue.date)).length,20);
+assert.equal((await run(store,'retry')).created,issue.created);
+assert.equal(decide(0,[{n:10,w:1},{n:10,w:9}]).arm,1);
+assert.equal(decide(0,[{n:10,w:8},{n:0,w:0}]).arm,1);
+console.log('SQLite round trip, 20 decisions, retry and exploration tests passed');

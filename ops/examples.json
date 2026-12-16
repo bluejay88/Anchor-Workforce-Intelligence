@@ -1,0 +1,122 @@
+[
+  [
+    "A client asks for a Friday delivery, but two jobs already need the same crew.",
+    "List the cost of moving each deadline before promising a date.",
+    "Offer a smaller first delivery and confirm the balance separately.",
+    "Commitments kept on time"
+  ],
+  [
+    "Six people each have 25 productive hours and orders need 170 hours.",
+    "Close the 20-hour gap by moving work with flexible dates.",
+    "Ask whether removing a recurring handoff frees 20 hours before adding a shift.",
+    "Hours still uncovered"
+  ],
+  [
+    "Overtime returns each month but peaks on just two days.",
+    "Separate the hours needed every week from the monthly surge.",
+    "Trial a redesigned rota for the peak days and record the remaining backlog.",
+    "Recurring hours above capacity"
+  ],
+  [
+    "Both people who can close the shop are booked on mornings.",
+    "Mark closing skills on the rota before assigning the rest of the shifts.",
+    "Agree on a backup closer for each day before approving swaps.",
+    "Shifts with no trained backup"
+  ],
+  [
+    "A packing error keeps appearing after a product change.",
+    "Place a correct sample at the workstation and ask for a practice run.",
+    "Compare two short demonstrations using the same quality check.",
+    "Corrections per 100 orders"
+  ],
+  [
+    "Late schedule changes keep coming up in team discussions.",
+    "Run a voluntary check-in about how much advance notice helps.",
+    "Test a fixed schedule release day and collect anonymous feedback.",
+    "Last-minute rota changes"
+  ],
+  [
+    "A new team member has equipment but no system access.",
+    "Assign an access check to a named coordinator before each start date.",
+    "Prepare an offline practice task so the first session can still run.",
+    "Time to first supported task"
+  ],
+  [
+    "Finished orders wait until afternoon for approval.",
+    "Compare waiting time before approval with time spent doing the review.",
+    "Try two smaller review windows for a week.",
+    "Median hours in queue"
+  ],
+  [
+    "Two staffing options have different training costs.",
+    "Spread onboarding time across the productive hours expected in the first month.",
+    "Compare the options again with fewer orders to test the downside.",
+    "Cost per productive hour"
+  ],
+  [
+    "A large order is likely but unsigned.",
+    "Build a confirmed-only schedule and a second version with the extra hours.",
+    "Agree on the last day a decision can change the staffing plan.",
+    "Forecast error in hours"
+  ],
+  [
+    "Only one person knows how to reconcile inventory.",
+    "Document the exceptions as well as the usual steps.",
+    "Have a backup run the process with the usual owner observing.",
+    "Critical tasks with backup"
+  ],
+  [
+    "The weekly meeting ends with the same unresolved issues.",
+    "Open with the oldest blocker and name the person who can resolve it.",
+    "End with a read-back of each decision and its deadline.",
+    "Actions completed by due date"
+  ],
+  [
+    "Returns increase after a packaging change.",
+    "Compare return reasons for the old and new versions.",
+    "Check the first five packages in each batch before dispatch.",
+    "Returns per 100 shipments"
+  ],
+  [
+    "A college offers a short course for future hires.",
+    "Compare sample exercises with the tasks new hires do in week one.",
+    "Invite the instructor to review a mock task and revise the assessment.",
+    "Course tasks aligned to work"
+  ],
+  [
+    "Order references are copied into two systems.",
+    "Test an import on ten invented orders and reconcile every field.",
+    "Include a duplicate and a missing field in the test before expanding it.",
+    "Minutes spent correcting transfers"
+  ],
+  [
+    "Two reports disagree about completed jobs.",
+    "Agree whether completion means dispatched or accepted by the client.",
+    "Use one cutoff time and reconcile a small sample of jobs.",
+    "Unmatched records per review"
+  ],
+  [
+    "A service page earns impressions but few clicks.",
+    "Compare the visible heading with the question people actually search for.",
+    "Answer the question in the opening paragraph and track the next comparable period.",
+    "Clicks per 100 search impressions"
+  ],
+  [
+    "Customers keep asking how to plan for a busy week.",
+    "Show a worked example with a clear constraint and a decision.",
+    "Turn the most common follow-up into a short checklist.",
+    "Readers using the linked tool"
+  ],
+  [
+    "An inquiry goes unanswered during a staff absence.",
+    "Set a backup inbox owner and hand over open conversations each day.",
+    "Review the oldest unanswered request first at a fixed time.",
+    "Hours to first response"
+  ],
+  [
+    "The primary supplier cannot deliver on Monday.",
+    "List the orders that can still ship from existing stock.",
+    "Rehearse a backup order using a sample request and no payment.",
+    "Time to restore minimum service"
+  ]
+]
